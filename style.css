@@ -1,0 +1,1278 @@
+/* Main Stylesheet - Preserves existing Figma layout tokens & adds responsive/interactive support */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--des-body-regular-font-family, "Roboto", sans-serif);
+  color: var(--color-text-dark, #282828);
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+.desktop-1440-px,
+.desktop-1440-px * {
+  box-sizing: border-box;
+}
+
+.desktop-1440-px {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* ========================
+   HERO & NAVIGATION
+   ======================== */
+.hero-section-1 {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 100%;
+  background: linear-gradient(
+    261.18deg,
+    rgba(250, 251, 255, 1) 0%,
+    rgba(250, 251, 255, 1) 100%
+  );
+  position: relative;
+}
+
+.hero-section-2 {
+  width: 100%;
+  max-width: 1440px;
+  min-height: 829px;
+  position: relative;
+  overflow: hidden;
+  padding-top: 100px;
+}
+
+.ellipse-8 {
+  background: #f5f6fa;
+  border-radius: 50%;
+  width: 974px;
+  height: 974px;
+  position: absolute;
+  left: -368px;
+  top: 212px;
+  filter: blur(125px);
+  pointer-events: none;
+}
+
+.hero-inner {
+  width: 100%;
+  max-width: 1440px;
+  min-height: 729px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 24px 60px 72px;
+  gap: 24px;
+}
+
+.frame-249 {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 606px;
+  max-width: 100%;
+  position: relative;
+  z-index: 3;
+}
+
+.group-15 {
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 620px;
+  position: relative;
+}
+
+.simplifying-compliance-for-research-analysts {
+  text-align: left;
+  font-family: var(--des-h1-heading-font-family, "Roboto", sans-serif);
+  font-size: var(--des-h1-heading-font-size, 64px);
+  line-height: var(--des-h1-heading-line-height, 85px);
+  font-weight: var(--des-h1-heading-font-weight, 700);
+  position: relative;
+  width: 100%;
+}
+
+.simplifying-compliance-for-research-analysts-span {
+  color: #000000;
+}
+
+.simplifying-compliance-for-research-analysts-span2 {
+  color: #4356d6;
+  position: relative;
+  display: inline-block;
+}
+
+.vector {
+  width: 104%;
+  height: auto;
+  position: absolute;
+  left: -2%;
+  bottom: -14px;
+  display: block;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.tablet-br {
+  display: none;
+}
+
+.stay-focused-on-your-insights-we-ll-handle-the-compliance-our-expert-solutions-ensure-your-research-practices-meet-every-regulatory-requirement-with-confidence-and-ease {
+  color: #000000;
+  text-align: left;
+  font-family: var(--des-body-regular-font-family, "Roboto", sans-serif);
+  font-size: var(--des-body-regular-font-size, 18px);
+  line-height: var(--des-body-regular-line-height, 32px);
+  font-weight: var(--des-body-regular-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+
+.frame-1151 {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 466px;
+  position: relative;
+}
+
+.frame-1148,
+.frame-1149,
+.frame-1150 {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.check,
+.check2,
+.check3 {
+  border-radius: 100px;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+
+.end-to-end-compliance-support,
+.regulatory-filings-made-simple,
+.tailored-solutions-for-independent-analysts-firms {
+  color: #000000;
+  text-align: left;
+  font-family: var(--des-body-regular-font-family, "Roboto", sans-serif);
+  font-size: var(--des-body-regular-font-size, 18px);
+  line-height: var(--des-body-regular-line-height, 32px);
+  font-weight: var(--des-body-regular-font-weight, 400);
+  position: relative;
+}
+
+.frame-32 {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.buttons {
+  background: #4356d6;
+  border-radius: 8px;
+  border: 1px solid #4356d6;
+  padding: 14px 22px;
+  display: inline-flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-width: 213px;
+  height: 46px;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.buttons:hover,
+.buttons3:hover {
+  background: #3242b5;
+  border-color: #3242b5;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px -6px rgba(67, 86, 214, 0.45);
+}
+
+.contact-us {
+  color: #ffffff;
+  text-align: left;
+  font-family: var(--des-body-medium-font-family, "Roboto", sans-serif);
+  font-size: var(--des-body-medium-font-size, 18px);
+  line-height: var(--des-body-medium-line-height, normal);
+  font-weight: var(--des-body-medium-font-weight, 500);
+  position: relative;
+  white-space: nowrap;
+}
+
+.buttons2 {
+  background: rgba(67, 86, 214, 0);
+  border-radius: 8px;
+  border: 2px solid #4356d6;
+  padding: 14px 22px;
+  display: inline-flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  height: 46px;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.buttons2:hover {
+  background: rgba(67, 86, 214, 0.08);
+  transform: translateY(-1px);
+}
+
+.contact-us2 {
+  color: #4356d6;
+  text-align: left;
+  font-family: var(--des-body-medium-font-family, "Roboto", sans-serif);
+  font-size: var(--des-body-medium-font-size, 18px);
+  line-height: var(--des-body-medium-line-height, normal);
+  font-weight: var(--des-body-medium-font-weight, 500);
+  position: relative;
+  white-space: nowrap;
+}
+
+/* Hero Visual & Floating Cards */
+.desktop-br {
+  display: inline;
+}
+
+.hero-visual {
+  position: relative;
+  width: 739px;
+  max-width: 100%;
+  flex-shrink: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.banner-image {
+  width: 100%;
+  max-width: 739.13px;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+
+.group-13 {
+  position: static;
+}
+
+.frame-240 {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 22px 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 18px;
+  align-items: center;
+  justify-content: center;
+  width: 255px;
+  min-height: 121px;
+  position: absolute;
+  left: 52px;
+  bottom: 99px;
+  box-shadow: 0 16px 40px -12px rgba(27, 27, 67, 0.12);
+  border: 1px solid #eef0ff;
+}
+
+.mask-group {
+  flex-shrink: 0;
+  width: 72px;
+  height: 72px;
+  position: relative;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+
+.frame-238 {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.trusted-by {
+  color: #000000;
+  text-align: left;
+  font-family: var(--des-title-font-family, "Roboto", sans-serif);
+  font-size: var(--des-title-font-size, 20px);
+  line-height: var(--des-title-line-height, normal);
+  font-weight: var(--des-title-font-weight, 500);
+}
+
+._250 {
+  color: #4356d6;
+  text-align: left;
+  font-family: "Roboto", sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.professionals {
+  color: #000000;
+  text-align: left;
+  font-family: var(--des-title-font-family, "Roboto", sans-serif);
+  font-size: var(--des-title-font-size, 20px);
+  line-height: var(--des-title-line-height, normal);
+  font-weight: var(--des-title-font-weight, 500);
+}
+
+.frame-239 {
+  background: rgba(255, 255, 255, 0.88);
+  border-radius: 10px;
+  padding: 20px 15px;
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+  width: 252px;
+  min-height: 105px;
+  position: absolute;
+  right: 128px;
+  top: 236px;
+  backdrop-filter: blur(24px);
+  box-shadow: 0 16px 40px -12px rgba(27, 27, 67, 0.12);
+  border: 1px solid #eef0ff;
+}
+
+._4-8 {
+  color: #4356d6;
+  text-align: left;
+  font-family: "Inter", "Roboto", sans-serif;
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.frame-248 {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+}
+
+.frame-247 {
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  height: auto;
+  overflow: visible;
+}
+
+.clients-rating {
+  color: #000000;
+  text-align: left;
+  font-family: var(--des-title-font-family, "Roboto", sans-serif);
+  font-size: var(--des-title-font-size, 20px);
+  line-height: var(--des-title-line-height, normal);
+  font-weight: var(--des-title-font-weight, 500);
+}
+
+/* Navbar */
+.frame-33 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 50;
+  background: rgba(250, 251, 255, 0.92);
+  backdrop-filter: blur(12px);
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
+  border-bottom: 1px solid transparent;
+}
+
+.frame-33.scrolled {
+  box-shadow: 0 8px 30px -12px rgba(27, 27, 67, 0.12);
+  border-bottom-color: #e2e7ff;
+}
+
+.frame-322 {
+  width: 100%;
+  max-width: 1440px;
+  padding: 0 100px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  height: 100px;
+  position: relative;
+}
+
+.frame-1152 {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  height: 58px;
+}
+
+.objects {
+  flex-shrink: 0;
+  width: 45.71px;
+  height: 50px;
+  overflow: visible;
+  aspect-ratio: 45.71/50;
+}
+
+.logo {
+  color: #000000;
+  text-align: left;
+  font-family: "Roboto", sans-serif;
+  font-size: 43px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.frame-1212 {
+  display: flex;
+  flex-direction: row;
+  gap: 26px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+}
+
+.frame-1141,
+.frame-1207,
+.frame-1208,
+.frame-1209,
+.frame-1210,
+.frame-1211 {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.nav-link {
+  color: #282828;
+  text-align: left;
+  font-family: var(--des-body-medium-font-family, "Roboto", sans-serif);
+  font-size: var(--des-body-medium-font-size, 18px);
+  line-height: var(--des-body-medium-line-height, normal);
+  font-weight: var(--des-body-medium-font-weight, 500);
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+.nav-link:hover,
+.nav-link.active,
+.home {
+  color: #4356d6;
+  font-family: var(--des-body-medium-font-family, "Roboto", sans-serif);
+  font-size: var(--des-body-medium-font-size, 18px);
+  line-height: var(--des-body-medium-line-height, normal);
+  font-weight: var(--des-body-medium-font-weight, 500);
+}
+
+.home2 {
+  color: #282828;
+  font-family: var(--des-body-medium-font-family, "Roboto", sans-serif);
+  font-size: var(--des-body-medium-font-size, 18px);
+  line-height: var(--des-body-medium-line-height, normal);
+  font-weight: var(--des-body-medium-font-weight, 500);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.buttons3 {
+  background: #4356d6;
+  border-radius: 8px;
+  border: 1px solid #4356d6;
+  padding: 14px 22px;
+  display: inline-flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  height: 46px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.buttons-solar-phone-linear {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+
+.mobile-menu-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  border: 1px solid #e2e7ff;
+  background: #ffffff;
+  color: #282828;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.mobile-nav-drawer {
+  display: none;
+  width: 100%;
+  background: #ffffff;
+  border-top: 1px solid #e2e7ff;
+  border-bottom: 1px solid #e2e7ff;
+  padding: 16px 24px 24px;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mobile-nav-drawer.open {
+  display: flex;
+}
+
+.mobile-nav-link {
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: 500;
+  color: #282828;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.mobile-nav-link:hover,
+.mobile-nav-link.active {
+  background: #fafbff;
+  color: #4356d6;
+}
+
+/* ========================
+   WHY COMPLIANCE MATTERS SECTION
+   (Fixed: removed AutoHTML's scale(-1, 1) flip bug!)
+   ======================== */
+.frame-1162 {
+  background: #ffffff;
+  padding: 70px 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 1440px;
+  position: relative;
+  overflow: hidden;
+}
+
+.frame-1159 {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 1240px;
+  position: relative;
+}
+
+.frame-1153 {
+  display: flex;
+  flex-direction: row;
+  gap: 33px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.why-compliance-matters-for-research-analysts {
+  text-align: left;
+  font-family: var(--des-h2-heading-font-family, "Roboto", sans-serif);
+  font-size: var(--des-h2-heading-font-size, 48px);
+  line-height: var(--des-h2-heading-line-height, 70px);
+  font-weight: var(--des-h2-heading-font-weight, 600);
+  position: relative;
+  flex: 1;
+}
+
+.why-compliance-matters-for-research-analysts-span {
+  color: #000000;
+}
+
+.why-compliance-matters-for-research-analysts-span2 {
+  color: #4356d6;
+}
+
+.in-today-s-regulatory-environment-even-a-small-oversight-can-lead-to-penalties-reputational-risks-and-loss-of-client-trust-we-help-research-analysts-and-firms-navigate-complex-compliance-requirements-so-they-can-focus-on-delivering-high-quality-research-without-worry {
+  color: #000000;
+  text-align: left;
+  font-family: var(--des-body-regular-font-family, "Roboto", sans-serif);
+  font-size: var(--des-body-regular-font-size, 18px);
+  line-height: var(--des-body-regular-line-height, 32px);
+  font-weight: var(--des-body-regular-font-weight, 400);
+  position: relative;
+  flex: 1;
+}
+
+.frame-1158 {
+  display: flex;
+  flex-direction: row;
+  gap: 52px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.group-12 {
+  flex: 1;
+  width: 100%;
+  max-width: 594px;
+  height: auto;
+  position: relative;
+  overflow: visible;
+  transform: scaleX(-1);
+}
+
+.frame-1157 {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex: 1;
+  position: relative;
+}
+
+.frame-1154,
+.frame-11572,
+.frame-11582 {
+  background: #fafbff;
+  border-radius: 8px;
+  border: 1px solid #e2e7ff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.frame-1154:hover,
+.frame-11572:hover,
+.frame-11582:hover {
+  border-color: #b2c0fe;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -14px rgba(67, 86, 214, 0.2);
+}
+
+.frame-11622 {
+  display: flex;
+  flex-direction: row;
+  gap: 26px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.mask-group2,
+.mask-group3,
+.mask-group4 {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  position: relative;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+
+.frame-1164 {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  align-items: flex-start;
+  justify-content: center;
+  flex: 1;
+  position: relative;
+}
+
+.regulatory-clarity,
+.hassle-free-filings-clarity,
+.risk-protection {
+  color: #000000;
+  text-align: left;
+  font-family: var(--des-large-title-font-family, "Roboto", sans-serif);
+  font-size: var(--des-large-title-font-size, 24px);
+  line-height: var(--des-large-title-line-height, 32px);
+  font-weight: var(--des-large-title-font-weight, 600);
+  position: relative;
+}
+
+.we-decode-complex-compliance-rules-into-simple-actionable-steps,
+.from-registration-to-ongoing-reporting-we-manage-it-end-to-end,
+.stay-ahead-of-audits-inspections-and-compliance-gaps-with-proactive-support {
+  color: #000000;
+  text-align: left;
+  font-family: var(--des-body-regular-font-family, "Roboto", sans-serif);
+  font-size: var(--des-body-regular-font-size, 18px);
+  line-height: var(--des-body-regular-line-height, 32px);
+  font-weight: var(--des-body-regular-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+  min-height: 59px;
+}
+
+.path-20605 {
+  flex-shrink: 0;
+  width: 112px;
+  height: 115px;
+  position: absolute;
+  left: 492px;
+  top: 78px;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.group {
+  flex-shrink: 0;
+  width: 138px;
+  height: 35px;
+  position: absolute;
+  left: -100px;
+  bottom: -46px;
+  pointer-events: none;
+  overflow: visible;
+  transform: scaleX(-1);
+}
+
+/* ========================
+   MODAL & FORM CONTROLS
+   ======================== */
+.section-eyebrow {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #4356d6;
+  margin-bottom: 10px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-field label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #000000;
+}
+
+.form-field input {
+  width: 100%;
+  border: 1px solid #e2e7ff;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-family: inherit;
+  font-size: 15px;
+  color: #282828;
+  background: #ffffff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-field input:focus {
+  outline: none;
+  border-color: #4356d6;
+  box-shadow: 0 0 0 3px rgba(67, 86, 214, 0.12);
+}
+
+.form-feedback {
+  display: none;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: #fafbff;
+  border: 1px solid #4356d6;
+  color: #4356d6;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.form-feedback.visible {
+  display: block;
+}
+
+/* Consultation Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(17, 24, 39, 0.55);
+  backdrop-filter: blur(4px);
+  z-index: 100;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal-backdrop.open {
+  display: flex;
+}
+
+.modal-card {
+  background: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #e2e7ff;
+  max-width: 500px;
+  width: 100%;
+  padding: 28px;
+  box-shadow: 0 24px 60px -15px rgba(0, 0, 0, 0.25);
+  position: relative;
+}
+
+.modal-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid #e2e7ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  color: #282828;
+  cursor: pointer;
+}
+
+/* ========================
+   RESPONSIVE BREAKPOINTS
+   ======================== */
+
+/* Smaller desktop / laptop padding adjustments (preserve desktop typography) */
+@media (max-width: 1280px) {
+  .frame-322 {
+    padding: 0 40px;
+  }
+
+  .hero-inner {
+    padding: 40px 40px 60px;
+  }
+
+  .frame-1162 {
+    padding: 60px 40px;
+  }
+
+  .frame-240 {
+    left: 16px;
+    bottom: 24px;
+    width: 230px;
+  }
+
+  .frame-239 {
+    right: 24px;
+    top: 140px;
+    width: 225px;
+  }
+
+  .path-20605 {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .frame-322 {
+    height: 88px;
+    padding: 0 32px;
+  }
+
+  .hero-section-2 {
+    padding-top: 88px;
+    min-height: auto;
+  }
+
+  .frame-1212 {
+    display: none;
+  }
+
+  .nav-actions .buttons3 {
+    display: inline-flex;
+    height: 42px;
+    padding: 10px 18px;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .desktop-br {
+    display: none;
+  }
+
+  .tablet-br {
+    display: inline;
+  }
+
+  .hero-inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 36px 32px 56px;
+    gap: 28px;
+  }
+
+  .frame-249 {
+    width: 100%;
+    max-width: 704px;
+    align-items: center;
+  }
+
+  .group-15 {
+    max-width: 100%;
+  }
+
+  .simplifying-compliance-for-research-analysts {
+    text-align: center;
+    font-family: var(--ta-h1-heading-font-family, "Roboto", sans-serif);
+    font-size: var(--ta-h1-heading-font-size, 54px);
+    line-height: var(--ta-h1-heading-line-height, 75px);
+    font-weight: var(--ta-h1-heading-font-weight, 700);
+  }
+
+  .vector {
+    width: 104%;
+    max-width: none;
+    left: -2%;
+    bottom: -12px;
+    margin: 0;
+  }
+
+  .stay-focused-on-your-insights-we-ll-handle-the-compliance-our-expert-solutions-ensure-your-research-practices-meet-every-regulatory-requirement-with-confidence-and-ease {
+    text-align: center;
+    max-width: 580px;
+    margin: 0 auto;
+  }
+
+  .frame-1151 {
+    width: fit-content;
+    max-width: 100%;
+    align-items: flex-start;
+    margin: 0 auto;
+  }
+
+  .frame-32 {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    width: 100%;
+    max-width: 580px;
+    margin: 0 auto;
+  }
+
+  .frame-240 {
+    left: 14px;
+    bottom: 66px;
+    width: 215px;
+    min-height: 102px;
+    padding: 14px 16px;
+  }
+
+  .frame-239 {
+    right: 26px;
+    top: 190px;
+    width: 215px;
+    min-height: 92px;
+    padding: 14px;
+  }
+
+  .frame-1162 {
+    padding: 56px 32px 68px;
+  }
+
+  .frame-1153 {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 18px;
+  }
+
+  .why-compliance-matters-for-research-analysts {
+    text-align: center;
+    max-width: 640px;
+    font-family: var(--ta-h2-heading-font-family, "Roboto", sans-serif);
+    font-size: var(--ta-h2-heading-font-size, 46px);
+    line-height: var(--ta-h2-heading-line-height, 60px);
+    font-weight: var(--ta-h2-heading-font-weight, 600);
+  }
+
+  .in-today-s-regulatory-environment-even-a-small-oversight-can-lead-to-penalties-reputational-risks-and-loss-of-client-trust-we-help-research-analysts-and-firms-navigate-complex-compliance-requirements-so-they-can-focus-on-delivering-high-quality-research-without-worry {
+    text-align: center;
+    max-width: 620px;
+    margin: 0 auto;
+  }
+
+  .frame-1158 {
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+  }
+
+  .group-12 {
+    max-width: 490px;
+    margin: 14px auto 0;
+  }
+
+  .path-20605 {
+    display: block;
+    width: 92px;
+    height: 94px;
+    right: 36px;
+    left: auto;
+    top: 265px;
+  }
+
+  .group {
+    position: relative;
+    left: -32px;
+    bottom: auto;
+    align-self: flex-start;
+    margin: -6px 0 4px;
+    transform: scaleX(-1);
+  }
+
+  .frame-1157 {
+    width: 100%;
+    max-width: 660px;
+    margin: 0 auto;
+    gap: 22px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .frame-322 {
+    height: 80px;
+    padding: 0 20px;
+  }
+
+  .nav-actions .buttons3,
+  .path-20605 {
+    display: none;
+  }
+
+  .hero-section-2 {
+    padding-top: 80px;
+    min-height: auto;
+  }
+
+  .objects {
+    width: 34px;
+    height: 38px;
+  }
+
+  .logo {
+    font-size: 30px;
+  }
+
+  .hero-inner {
+    align-items: flex-start;
+    text-align: left;
+    padding: 28px 20px 44px;
+    gap: 32px;
+  }
+
+  .frame-249 {
+    align-items: flex-start;
+  }
+
+  .tablet-br {
+    display: none;
+  }
+
+  .simplifying-compliance-for-research-analysts {
+    text-align: left;
+    font-family: var(--mo-h1-heading-font-family, "Roboto", sans-serif);
+    font-size: var(--mo-h1-heading-font-size, 38px);
+    line-height: var(--mo-h1-heading-line-height, 48px);
+    font-weight: var(--mo-h1-heading-font-weight, 700);
+  }
+
+  .vector {
+    width: 104%;
+    max-width: 240px;
+    left: -2%;
+    bottom: -10px;
+    margin: 0;
+  }
+
+  .stay-focused-on-your-insights-we-ll-handle-the-compliance-our-expert-solutions-ensure-your-research-practices-meet-every-regulatory-requirement-with-confidence-and-ease {
+    text-align: left;
+  }
+
+  .frame-1151 {
+    margin: 0;
+  }
+
+  .frame-32 {
+    width: 100%;
+    gap: 12px;
+    justify-content: flex-start;
+  }
+
+  .buttons,
+  .buttons2 {
+    width: 100%;
+  }
+
+  .hero-visual {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .group-13 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+  }
+
+  .frame-240,
+  .frame-239 {
+    position: static;
+    width: 100%;
+    max-width: 260px;
+    min-height: auto;
+    padding: 18px 16px;
+    gap: 14px;
+  }
+
+  .mask-group {
+    width: 60px;
+    height: 60px;
+  }
+
+  ._250,
+  ._4-8 {
+    font-size: 36px;
+  }
+
+  .trusted-by,
+  .professionals,
+  .clients-rating {
+    font-family: var(--mo-title-font-family, "Roboto", sans-serif);
+    font-size: var(--mo-title-font-size, 19px);
+    line-height: var(--mo-title-line-height, normal);
+    font-weight: var(--mo-title-font-weight, 500);
+  }
+
+  .frame-1162 {
+    padding: 48px 20px;
+  }
+
+  .frame-1153,
+  .frame-1158 {
+    align-items: flex-start;
+  }
+
+  .why-compliance-matters-for-research-analysts {
+    text-align: left;
+    font-family: var(--mo-h2-heading-font-family, "Roboto", sans-serif);
+    font-size: var(--mo-h2-heading-font-size, 34px);
+    line-height: var(--mo-h2-heading-line-height, 48px);
+    font-weight: var(--mo-h2-heading-font-weight, 600);
+  }
+
+  .regulatory-clarity,
+  .hassle-free-filings-clarity,
+  .risk-protection {
+    font-family: var(--mo-large-title-font-family, "Roboto", sans-serif);
+    font-size: var(--mo-large-title-font-size, 22px);
+    line-height: var(--mo-large-title-line-height, 32px);
+    font-weight: var(--mo-large-title-font-weight, 600);
+  }
+
+  .in-today-s-regulatory-environment-even-a-small-oversight-can-lead-to-penalties-reputational-risks-and-loss-of-client-trust-we-help-research-analysts-and-firms-navigate-complex-compliance-requirements-so-they-can-focus-on-delivering-high-quality-research-without-worry {
+    text-align: left;
+  }
+
+  .group {
+    display: none;
+  }
+}
